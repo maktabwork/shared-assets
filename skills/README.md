@@ -19,6 +19,7 @@ All custom skills live here — versioned on GitHub. **Do not edit copies** unde
 | `security-check` | Weekly security sweep of all repos and live sites; fixes safe issues, reports risky ones |
 | `align-project-docs` | Keep a project's description, brief in the app and README in line; create projects through the Monjizeen MCP |
 | `refresh` | Sync **active workspace** repo — pull, deps, migrate, restart dev server |
+| `install-agent-repo` | Install a `maktabwork/` repo on the VPS agent worker: clone once, detect checks, prove green at HEAD, write policy, stop before merge |
 
 ### Service skills
 
@@ -99,6 +100,9 @@ skills/
 ├── finish-work/SKILL.md
 ├── cleanup/SKILL.md
 ├── refresh/SKILL.md
+├── install-agent-repo/
+│   ├── SKILL.md
+│   └── scripts/detect-checks.sh
 ├── new-project/SKILL.md
 ├── init-project/
 │   ├── SKILL.md      # alias → new-project
